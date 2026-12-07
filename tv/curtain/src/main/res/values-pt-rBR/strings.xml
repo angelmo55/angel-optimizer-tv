@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Clean Your TV</string>
+    <string name="caption">Clean Your TV</string>
+    <string name="hint">Mantenha a TV ligada, seu telefone mostra os detalhes.</string>
+    <string name="chip">Ponto de restauração</string>
+    <string name="all_clean">Tudo limpo.</string>
+    <string name="stage_scan">Salvando um ponto de restauração...</string>
+    <string name="stage_restore_saved">Ponto de restauração salvo</string>
+    <string name="stage_off">Desligando as coisas: %1$d de %2$d...</string>
+    <string name="stage_off_group">%1$s: %2$d de %3$d...</string>
+    <string name="stage_group_done">%1$d desligado</string>
+    <string name="stage_group_done_group">%1$s desligado (%2$d)</string>
+    <string name="stage_install">Instalando a nova tela inicial</string>
+    <string name="stage_installed">Nova tela inicial instalada</string>
+    <string name="stage_finale">Mudando para casa</string>
+    <string name="group_adverts">Anúncios</string>
+    <string name="group_tracking">Rastreamento</string>
+    <string name="group_nobody">Aplicações que ninguém pediu</string>
+    <string name="group_brand">%1$s extras</string>
+    <string name="group_brand_unknown">Extras do fabricante</string>
+    <string name="group_shop">Modo de compra e demonstração</string>
+    <string name="group_other">Outras aplicações</string>
+</resources>

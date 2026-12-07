@@ -1,0 +1,11 @@
+<resources>
+    <string name="angel_connect">Connect TV</string>
+    <string name="angel_empty_help">Connect once. Manage cleanup, apps, diagnostics, home screen and backups here.</string>
+    <string name="angel_diagnostics">Diagnostics</string>
+    <string name="angel_diagnostics_sub">Memory, CPU, storage, connection and temperature</string>
+    <string name="angel_apps">App tools</string>
+    <string name="angel_performance">Performance controls</string>
+    <string name="angel_themes">Angel Home themes</string>
+    <string name="angel_cleanup">Review TV cleanup</string>
+    <string name="angel_language">App language</string>
+</resources>

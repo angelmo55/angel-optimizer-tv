@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.angel.home'; compileSdk 35
+ defaultConfig { applicationId 'com.angel.home'; minSdk 26; targetSdk 32; versionCode 4; versionName '2.0.2' }
+}

@@ -1,0 +1,11 @@
+<resources>
+    <string name="angel_connect">Conectar TV</string>
+    <string name="angel_empty_help">Vincula la TV una vez. Aquí tienes la limpieza, las aplicaciones, el diagnóstico, la pantalla de inicio y las copias.</string>
+    <string name="angel_diagnostics">Diagnóstico</string>
+    <string name="angel_diagnostics_sub">Memoria, CPU, almacenamiento, conexión y temperatura</string>
+    <string name="angel_apps">Herramientas de aplicaciones</string>
+    <string name="angel_performance">Controles de rendimiento</string>
+    <string name="angel_themes">Temas de Angel Home</string>
+    <string name="angel_cleanup">Revisar limpieza de la TV</string>
+    <string name="angel_language">Idioma de la app</string>
+</resources>
